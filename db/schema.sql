@@ -203,7 +203,7 @@ CREATE TABLE `player_skills` (
   `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
   `run_player_id` BIGINT UNSIGNED NOT NULL,
   `skill_id` SMALLINT UNSIGNED NOT NULL,
-  `slot` ENUM('Q','W','E','R') NULL DEFAULT NULL,
+  `slot` ENUM('Q','E','C','R') NULL DEFAULT NULL,
   `skill_level` SMALLINT UNSIGNED NOT NULL DEFAULT 1,
   `is_evolved` BOOLEAN NOT NULL DEFAULT 0,
   FOREIGN KEY (run_player_id) REFERENCES run_players (id),
@@ -275,7 +275,7 @@ INSERT INTO `classes` (`id`, `code`, `name`, `asset_key`) VALUES
 (4, 'archer', '궁수', 'hero.archer');
 
 INSERT INTO `monster_families` (`tier`, `name`, `boss_name`) VALUES
-(1, '해골', '해골왕'),
+(1, '해골', '해골 군주'),
 (2, '슬라임', '슬라임 군주'),
 (3, '골렘', '고대 암석 골렘'),
 (4, '늑대', '붉은 달의 늑대왕'),
@@ -302,16 +302,16 @@ INSERT INTO `monster_families` (`tier`, `name`, `boss_name`) VALUES
 (25, '드래곤', '종말룡 아자르크');
 
 INSERT INTO `monsters` (`id`, `tier`, `name`, `is_boss`, `max_hp`, `attack`, `pattern_config`, `asset_key`) VALUES
-(1, 1, '약한 해골', 0, NULL, NULL, NULL, 'monster.01.01'),
-(2, 1, '해골 병사', 0, NULL, NULL, NULL, 'monster.01.02'),
-(3, 1, '해골 전사', 0, NULL, NULL, NULL, 'monster.01.03'),
-(4, 1, '해골 기사', 0, NULL, NULL, NULL, 'monster.01.04'),
-(5, 1, '해골 광전사', 0, NULL, NULL, NULL, 'monster.01.05'),
-(6, 1, '해골 궁수', 0, NULL, NULL, NULL, 'monster.01.06'),
-(7, 1, '해골 마법사', 0, NULL, NULL, NULL, 'monster.01.07'),
-(8, 1, '해골 중갑기사', 0, NULL, NULL, NULL, 'monster.01.08'),
-(9, 1, '해골 근위대장', 0, NULL, NULL, NULL, 'monster.01.09'),
-(10, 1, '해골왕', 1, NULL, NULL, NULL, 'monster.01.10'),
+(1, 1, '해골 검사', 0, NULL, NULL, NULL, 'monster.01.01'),
+(2, 1, '해골 방패병', 0, NULL, NULL, NULL, 'monster.01.02'),
+(3, 1, '해골 궁수', 0, NULL, NULL, NULL, 'monster.01.03'),
+(4, 1, '해골 마법사', 0, NULL, NULL, NULL, 'monster.01.04'),
+(5, 1, '해골 돌격병', 0, NULL, NULL, NULL, 'monster.01.05'),
+(6, 1, '해골 폭탄병', 0, NULL, NULL, NULL, 'monster.01.06'),
+(7, 1, '해골 사제', 0, NULL, NULL, NULL, 'monster.01.07'),
+(8, 1, '해골 기사', 0, NULL, NULL, NULL, 'monster.01.08'),
+(9, 1, '해골 암살자', 0, NULL, NULL, NULL, 'monster.01.09'),
+(10, 1, '해골 군주', 1, NULL, NULL, NULL, 'monster.01.10'),
 (11, 2, '슬라임 1형', 0, NULL, NULL, NULL, 'monster.02.01'),
 (12, 2, '슬라임 2형', 0, NULL, NULL, NULL, 'monster.02.02'),
 (13, 2, '슬라임 3형', 0, NULL, NULL, NULL, 'monster.02.03'),
